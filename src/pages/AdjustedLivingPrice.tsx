@@ -134,14 +134,17 @@ export default function Home() {
 
         const key = process.env.NEXT_PUBLIC_GOOGLE_API_KEY;
         try {
+            console.log(key);
             const homeResponse = await axios.get('https://maps.googleapis.com/maps/api/geocode/json', {
                 params: {
                     address: address,
                     key: process.env.NEXT_PUBLIC_GOOGLE_API_KEY
                 }
             });
+	    console.log(homeResponse);
 
             const homeLocation = homeResponse.data.results[0].geometry.location;
+            console.log(homeLocation);
             setCoordinates(homeLocation);
             setOriginLatitude(homeLocation.lat);
             setOriginLongitude(homeLocation.lng);

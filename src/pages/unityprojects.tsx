@@ -33,16 +33,15 @@ export default function Home() {
         </div>
 
         <div className={styles.grid}>
-		  <a
-            href="https://www.dropbox.com/scl/fi/4no50v8c40x7g695dngss/Tridquest-Origins-Pre-Alpha-6.zip?rlkey=bi56qu2finxbgvl550bxmx24r&st=jwp4hyqr&dl=0"
+	  <a
+            href="TridquestOrigins/tridquestOriginsLanding"
             className={styles.card}
-            target="_blank"
           >
             <h2 className={inter.className}>
-              Tridquest Origins Pre Alpha 6 <span>-&gt;</span>
+              Tridquest Origins Pre Alpha 7 <span>-&gt;</span>
             </h2>
             <p className={inter.className}>
-             Started earliest development in July 2025. Out of Hiatus and in active development since May 2026. Newest update released <code>25/07/2026 01:08am</code>
+             Started earliest development in July 2025. Newest update released <code>04/09/2026 02:37pm</code>
             </p>
           </a>
 			

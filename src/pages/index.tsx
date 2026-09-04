@@ -22,8 +22,8 @@ export default function Home() {
                     </video>
                 </div>
                 <div className={styles.spin}>
-                    <a href="BubbRTS/bubbRTSLanding">
-                        <code className={styles.code}>BubbRTSMobile v.025-A available here</code>
+                    <a href="TridquestOrigins/tridquestOriginsLanding">
+                        <code className={styles.code}>Tridquest Origins Pre Alpha 7 available here</code>
                     </a>
                 </div>
                 <div className={styles.grid}>

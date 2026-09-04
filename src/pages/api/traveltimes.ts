@@ -11,7 +11,7 @@ type TravelTime = {
 
 export default async function handler(
     req: NextApiRequest,
-    res: NextApiResponse<TravelTime[]> // Add the correct type here for the response
+    res: NextApiResponse<TravelTime[]>
 ) {
     const { origin } = req.query;
     const { destination } = req.query;
