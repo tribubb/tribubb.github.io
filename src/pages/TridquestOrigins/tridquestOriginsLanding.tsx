@@ -23,13 +23,13 @@ export default function Home() {
               <div className={styles.basicBorder}> 
                   <p className={inter.className}>Tridquest Origins is a multiplayer tactical role-playing game taking place on a primitive continent, at the onset of an invasion.</p> <br/>
                   <p className={inter.className}>In Tridquest Origins, you create a character, compete in arena fights, explore the world, its settlements and a dungeon.</p><br/>
-                  <p className={inter.className}>Currently under development, latest release on 4 September 2026</p>
+                  <p className={inter.className}>Currently under development, latest release on 3 December 2026, next release February/March</p>
               </div> 
           </div>
 
         <div className={styles.grid}>
           <a
-            href="https://www.dropbox.com/scl/fi/obj22dfxws5gi7543jnm5/Tridquest-Origins-Pre-Alpha-7.zip?rlkey=9rf952gp65dxnwpg9r4xeh7k6&st=1usjqo57&dl=0"
+            href="https://www.dropbox.com/scl/fi/4yemcg9l4auybfm0x6b5c/Tridquest-Origins-7_5-Yay.zip?rlkey=cxq2ed16xgkegu3e65lnytmfr&st=icnmqb1y&dl=0"
             className={styles.card}
             target="_blank"
           >
