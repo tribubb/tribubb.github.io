@@ -37,7 +37,7 @@ export default function Home() {
               Download <span>-&gt;</span>
             </h2>
             <p className={inter.className}>
-             Download Pre-Alpha 7 from Dropbox
+             Download Pre-Alpha 7.5 from Dropbox
             </p>
           </a>
 
