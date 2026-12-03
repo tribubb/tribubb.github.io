@@ -23,7 +23,7 @@ export default function Home() {
                 </div>
                 <div className={styles.spin}>
                     <a href="TridquestOrigins/tridquestOriginsLanding">
-                        <code className={styles.code}>Tridquest Origins Pre Alpha 7 available here</code>
+                        <code className={styles.code}>Tridquest Origins Pre Alpha 7.5 available here</code>
                     </a>
                 </div>
                 <div className={styles.grid}>
