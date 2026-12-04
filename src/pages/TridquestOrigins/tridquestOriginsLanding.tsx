@@ -29,7 +29,7 @@ export default function Home() {
 
         <div className={styles.grid}>
           <a
-            href="https://www.dropbox.com/scl/fi/i0om24878w0h73j9ku397/Tridquest-Origins-Pre-Alpha-7_5-Final.zip?rlkey=n2hvp4mdkzgao3u9lwtz3eh8w&st=e4vglln2&dl=0"
+            href="https://www.dropbox.com/scl/fi/5an675ot9m07i4lxzt0vw/Tridquest-Origins-Pre-Alpha-7_5-Final-Version.zip?rlkey=r753a750gspkpwbiyi63id23q&st=3tsvn6wk&dl=0"
             className={styles.card}
             target="_blank"
           >
